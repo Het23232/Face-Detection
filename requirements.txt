@@ -6,6 +6,7 @@ streamlit-webrtc
 av
 opencv-python<5
 opencv-python-headless<5
+opencv-contrib-python-headless<5
 pandas
 numpy
 pillow
